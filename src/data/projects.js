@@ -1,0 +1,71 @@
+export const projects = [
+  {
+    id: "ragguard",
+    title: "RAGGUARD — Student Safety & Anti-Ragging Platform",
+    category: "Full-Stack + AI + Safety",
+    shortDescription: "An AI-powered campus safety platform designed to help students report incidents, access emergency support, and help administrators identify safety patterns.",
+    description: "RAGGUARD provides a centralized digital platform where students can report incidents, receive guided assistance and access emergency support. It combines normal incident reporting with AI assistance, risk detection, emergency workflows and administrative monitoring.",
+    technologies: ["React", "Vite", "Tailwind CSS", "Node.js", "Express.js", "MySQL", "JWT", "bcrypt", "AI API"],
+    problem: "Students may hesitate to report incidents because traditional reporting systems can be complicated, slow or intimidating.",
+    solution: "RAGGUARD provides a centralized digital platform where students can report incidents, receive guided assistance and access emergency support.",
+    role: "Full-Stack Developer",
+    architecture: {
+      frontend: "React + Vite + Tailwind CSS",
+      backend: "Node.js + Express.js",
+      database: "MySQL",
+      authentication: "JWT + bcrypt",
+      ai: "External AI API through backend"
+    },
+    challenge: "Designing a system that combines normal incident reporting with AI assistance, risk detection, emergency workflows and administrative monitoring.",
+    outcome: "A functional prototype demonstrating how modern web technologies and AI can be combined to address a real-world campus safety problem.",
+    features: [
+      "Student authentication",
+      "Incident reporting",
+      "AI complaint assistant",
+      "AI risk detection",
+      "Emergency SOS",
+      "\"I'M NOT SAFE\" emergency action",
+      "Silent Signal",
+      "Wellbeing Check-in",
+      "Evidence Vault",
+      "Admin dashboard",
+      "Case investigation",
+      "Pattern detection",
+      "Audit logs",
+      "Risk classification",
+      "Secure backend architecture"
+    ],
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop",
+    github: "https://github.com/placeholder/ragguard",
+    liveDemo: null,
+    featured: true
+  },
+  {
+    id: "project-2",
+    title: "E-Commerce Dashboard",
+    category: "Frontend Development",
+    shortDescription: "A comprehensive admin dashboard for managing products, orders, and user analytics.",
+    description: "An interactive dashboard built to simplify store management. Includes real-time data visualization and product inventory controls.",
+    technologies: ["React", "Tailwind CSS", "Chart.js"],
+    problem: "Store owners lacked a unified view of their sales and inventory.",
+    solution: "Developed a responsive dashboard that aggregates data into easy-to-read charts and tables.",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+    github: "https://github.com/placeholder/dashboard",
+    liveDemo: null,
+    featured: false
+  },
+  {
+    id: "project-3",
+    title: "AI Content Generator",
+    category: "Full-Stack + AI",
+    shortDescription: "A web application that leverages AI to generate blog posts and marketing copy.",
+    description: "Integrated OpenAI APIs to create a tool that helps marketers generate high-quality content quickly.",
+    technologies: ["React", "Node.js", "Express", "OpenAI API"],
+    problem: "Content creation was time-consuming for small marketing teams.",
+    solution: "Built a prompt-based interface to generate tailored content snippets on demand.",
+    image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=2070&auto=format&fit=crop",
+    github: "https://github.com/placeholder/ai-generator",
+    liveDemo: null,
+    featured: false
+  }
+];
