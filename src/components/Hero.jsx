@@ -1,5 +1,5 @@
 import { motion, useMotionTemplate, useMotionValue } from 'framer-motion';
-import { MouseEvent, useEffect } from 'react';
+import { useEffect } from 'react';
 
 const Hero = () => {
   const mouseX = useMotionValue(0);
